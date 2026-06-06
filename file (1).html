@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Report your high electricity bill to help expose unfair pricing practices in the Philippines.">
+    <title>Report High Bill | Murang Kuryente Coalition</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="nav-logo">
+                <span class="logo-icon">⚡</span>
+                <span class="logo-text">Murang Kuryente</span>
+            </a>
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="education.html" class="nav-link">Learn</a></li>
+                <li><a href="updates.html" class="nav-link">Updates</a></li>
+                <li><a href="about.html" class="nav-link">About</a></li>
+                <li><a href="report.html" class="nav-link nav-cta active">Report Bill</a></li>
+                <li><a href="join.html" class="nav-link nav-cta-primary">Join Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <header class="page-header">
+        <div class="container">
+            <h1>Report Your High Electricity Bill</h1>
+            <p>Your report helps expose unfair electricity pricing and builds evidence for regulatory action.</p>
+        </div>
+    </header>
+
+    <!-- Report Form Section -->
+    <section class="section form-section">
+        <div class="container">
+            <div class="form-container">
+                <div class="form-info">
+                    <h2>Why Report?</h2>
+                    <ul class="info-list">
+                        <li>
+                            <span class="info-icon">📊</span>
+                            <div>
+                                <strong>Build Evidence</strong>
+                                <p>Collective reports strengthen our case for regulatory review.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="info-icon">🔍</span>
+                            <div>
+                                <strong>Expose Patterns</strong>
+                                <p>We identify unfair pricing across regions and providers.</p>
+                            </div>
+                        </li>
+                        <li>
+                            <span class="info-icon">⚖️</span>
+                            <div>
+                                <strong>Drive Action</strong>
+                                <p>Your data supports legislative and regulatory advocacy.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <div class="privacy-note">
+                        <strong>🔒 Your Privacy</strong>
+                        <p>Personal information is optional and kept confidential. Only aggregate data is shared publicly.</p>
+                    </div>
+                </div>
+
+                <form class="report-form" id="reportForm">
+                    <div class="form-group">
+                        <label for="name">Name <span class="optional">(Optional)</span></label>
+                        <input type="text" id="name" name="name" placeholder="Juan Dela Cruz">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="contact">Email or Phone <span class="optional">(Optional)</span></label>
+                        <input type="text" id="contact" name="contact" placeholder="email@example.com or 09XX-XXX-XXXX">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="location">Location <span class="required">*</span></label>
+                        <input type="text" id="location" name="location" placeholder="City/Municipality, Province" required>
+                        <span class="error-message" id="locationError">Please enter your location</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="provider">Electric Provider <span class="required">*</span></label>
+                        <select id="provider" name="provider" required>
+                            <option value="">Select your provider</option>
+                            <option value="meralco">Meralco</option>
+                            <option value="veco">VECO (Visayan Electric)</option>
+                            <option value="davao-light">Davao Light</option>
+                            <option value="cepalco">CEPALCO</option>
+                            <option value="ileco">ILECO I/II/III</option>
+                            <option value="beneco">BENECO</option>
+                            <option value="coop-other">Other Electric Cooperative</option>
+                            <option value="other">Other Provider</option>
+                        </select>
+                        <span class="error-message" id="providerError">Please select your provider</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="billAmount">Monthly Bill Amount (₱) <span class="required">*</span></label>
+                        <input type="number" id="billAmount" name="billAmount" placeholder="5000" min="1" required>
+                        <span class="error-message" id="billAmountError">Please enter a valid bill amount</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="billImage">Upload Bill Image <span class="optional">(Optional)</span></label>
+                        <div class="file-upload">
+                            <input type="file" id="billImage" name="billImage" accept="image/*,.pdf">
+                            <div class="file-upload-label">
+                                <span class="file-icon">📄</span>
+                                <span class="file-text">Click to upload or drag and drop</span>
+                                <span class="file-hint">PNG, JPG, or PDF (max 5MB)</span>
+                            </div>
+                            <span class="file-name" id="fileName"></span>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Additional Details <span class="optional">(Optional)</span></label>
+                        <textarea id="message" name="message" rows="4" placeholder="Describe any unusual charges, sudden increases, or concerns about your bill..."></textarea>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary btn-full">Submit Report</button>
+                </form>
+
+                <!-- Success Message -->
+                <div class="success-message" id="successMessage">
+                    <div class="success-icon">✓</div>
+                    <h3>Report Submitted Successfully!</h3>
+                    <p>Your report helps expose unfair electricity pricing. Together, we are building a stronger case for affordable electricity.</p>
+                    <a href="index.html" class="btn btn-outline">Return to Home</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="index.html" class="footer-logo">
+                        <span class="logo-icon">⚡</span>
+                        <span class="logo-text">Murang Kuryente</span>
+                    </a>
+                    <p>A coalition led by Murang Kuryente Party-list (Philippines) advocating for affordable electricity prices.</p>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="education.html">Learn</a></li>
+                        <li><a href="updates.html">Updates</a></li>
+                        <li><a href="about.html">About</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Take Action</h4>
+                    <ul>
+                        <li><a href="report.html">Report High Bill</a></li>
+                        <li><a href="join.html">Join Movement</a></li>
+                        <li><a href="education.html#rights">Know Your Rights</a></li>
+                    </ul>
+                </div>
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>Email: info@murangkuryente.ph</p>
+                    <p>Hotline: (02) 8888-KURYENTE</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Murang Kuryente Party-list Coalition. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
